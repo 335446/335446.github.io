@@ -1,0 +1,11 @@
+Handball Training Lab
+Training report
+
+Observations
+The app analyzed 30 frames at 0.25-second intervals. It marked 27 frames as unclear (90%) and classified three frames as having at least one wrist below shoulder height (5.25 s, 5.50 s, and 7.25 s). Zero frames were classified as having both wrists at or above shoulder height.
+
+Limitations
+An unclear result means the app lacked sufficiently visible shoulder or wrist landmarks to apply its rule. The export does not identify the cause. The app assesses wrist height relative to shoulder height in individual sampled frames, so the results cannot establish whether a pass was caught.
+
+Next step
+Record the same drill from the front with both shoulders and wrists in view. Compare the share of unclear frames with the 90% observed in this clip.

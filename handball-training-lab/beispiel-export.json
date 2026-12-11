@@ -1,0 +1,10 @@
+{
+  "samplingIntervalSeconds": 0.25,
+  "visibilityThreshold": 0.65,
+  "observations": [
+    {"timeSeconds": 0, "state": "other"},
+    {"timeSeconds": 0.25, "state": "raised"},
+    {"timeSeconds": 0.5, "state": "raised"},
+    {"timeSeconds": 0.75, "state": "unclear"}
+  ]
+}

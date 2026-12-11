@@ -1,0 +1,4 @@
+Handball Training Lab
+This browser-based prototype helps review arm position during a handball passing drill. It uses MediaPipe to locate the shoulders and wrists and checks whether both wrists are at or above shoulder height every 0.25 seconds. I used Antigravity during development and tested the app with one training clip.
+
+The app analyzed 30 frames. In three frames, at least one wrist was below shoulder height. The remaining 27 frames were marked as unclear because the required landmarks were insufficiently visible. I exported the observations as JSON and used ChatGPT to generate a short training report. The test shows how the app handles limited landmark visibility during a real drill.
